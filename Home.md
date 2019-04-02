@@ -1,6 +1,6 @@
 # Young And Digital Learning V2 website <img src="/images/YDL-Logo-220px.png" height="35" alt="YDL Logo">
 
-## ydl website
+## ydl website 
 
 Website for Young And Digital Learning V2. Go to [visit website](https://ydlearning.github.io)
 
