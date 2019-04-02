@@ -1,4 +1,4 @@
-# Young And Digital Learning V2 website <img src="/images/YDL-Logo-220px.png" height="35" alt="YDL Logo">
+# Young And Digital Learning V2 website <img src="https://raw.githubusercontent.com/ydlearning/ydlearning.github.io/master/images/YDL-Logo-35px.png" height="35" alt="YDL Logo">
 
 ## ydl website 
 
@@ -18,7 +18,7 @@ Our organization: [YoungAndDigitalLearning](https://github.com/ydlearning/)
 
 Homepage: [https://ydlearning.github.io](https://ydlearning.github.io)
 
-Wikipage: [wiki](../../wiki)
+Wikipage: [wiki](https://github.com/ydlearning/ydlearning.github.io/wiki)
 
 Rest-API: [api](https://api.ydlearning.com/)
 
@@ -35,9 +35,9 @@ API-Documentation:
 
 ## Tech Stack YDL
 
-<img src="/images/stack_features.jpg" alt="Tech stack">
+<img src="https://raw.githubusercontent.com/ydlearning/ydlearning.github.io/master/images/stack_features.jpg" alt="Tech stack">
 
-View bigger image file: [Image Link](/images/stack_features.jpg)
+View bigger image file: [Image Link](https://raw.githubusercontent.com/ydlearning/ydlearning.github.io/master/images/stack_features.jpg)
 
 
 ---
