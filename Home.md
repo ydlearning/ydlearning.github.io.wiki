@@ -1,4 +1,30 @@
-# Young And Digital Learning V2 website <img src="https://raw.githubusercontent.com/ydlearning/ydlearning.github.io/master/images/YDL-Logo-35px.png" height="35" alt="YDL Logo">
+  <p align="center">
+    <img alt="YDL Logo" src="https://raw.githubusercontent.com/ydlearning/ydlearning.github.io/master/images/YDL-Logo-220px.png" width="220">
+  </p>
+  <h1 align="center"> Young And Digital Learning V2 website - Wiki</h1>
+  <p align="center">
+  <!-- Website up status -->
+  <a target="_blank" href="https://stats.uptimerobot.com/jnNBohE9w">
+    <img alt="Website" src="https://img.shields.io/website/https/ydlearning.github.io.svg?down_message=offline&style=for-the-badge">
+  </a>
+  <!-- Website Uptime -->
+  <a target="_blank" href="https://stats.uptimerobot.com/jnNBohE9w">
+    <img alt="Uptime Robot ratio (7 days)" src="https://img.shields.io/uptimerobot/ratio/7/m782514222-44cd38ed633d998b4cdf9f76.svg?style=for-the-badge">
+  </a>
+  <!-- Vulnerabilities -->
+<a target="_blank" href="https://snyk.io/test/github/ydlearning/ydl-v2-front">
+    <img alt="Snyk Vulnerabilities for GitHub Repo" src="https://img.shields.io/snyk/vulnerabilities/github/ydlearning/ydl-v2-front.svg?style=for-the-badge">
+  </a>
+  <!-- Code Quality Codacy -->
+<a target="_blank" href="https://www.codacy.com/app/YD-Learning/ydlearning.github.io?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=ydlearning/ydlearning.github.io&amp;utm_campaign=Badge_Grade">
+    <img alt="Codacy grade" src="https://img.shields.io/codacy/grade/a0fb0a4fd9294d88abbb334d19a15fd4.svg?style=for-the-badge">
+  </a>
+  <!-- Cody Style Prettier -->
+  <a target="_blank" href="#badge">
+    <img alt="code style: prettier" src="https://img.shields.io/badge/code_style-prettier-ff69b4.svg?style=for-the-badge">
+  </a>
+</p>
+<br>
 
 ## ydl website 
 
@@ -9,9 +35,6 @@ This project was completed for the module "Programming Lab: Social Networking" a
 ### Version 2 (V2)
 
 Version 2 is a further development of Young And Digital Learning.
-
-## Server setup tutorial
-[tutorial](Server-setup-manual.md)
 
 ## Links 
 Our organization: [YoungAndDigitalLearning](https://github.com/ydlearning/)
